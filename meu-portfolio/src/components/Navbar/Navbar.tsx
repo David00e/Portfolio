@@ -9,15 +9,15 @@ function Navbar(){
             <h1>David Romão</h1>
 
             <ul>
-                <li><a href="">SOBRE MIM</a></li>
+                <li><a href="">Sobre</a></li>
 
-                <li><a href="">PROJETOS</a></li>
+                <li><a href="">Trajetória</a></li>
 
-                <li><a href="">HABILIDADES</a></li>
+                <li><a href="">Habilidades</a></li>
 
-                <li><a href="">TRAJETÓRIA</a></li>
+                <li><a href="">Projetos</a></li>
 
-                <li><a href="">CONTATO</a></li>
+                <li><a href="">Contato</a></li>
             </ul>
         </nav>
     );
