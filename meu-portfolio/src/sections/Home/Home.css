@@ -1,0 +1,18 @@
+.home-title {
+    color: white;
+    font-family: 'Raleway', sans-serif ;
+    font-size: 100px;
+    font-weight: 600;
+    margin-left: 40px;
+    margin-top: 120px;
+}
+
+.home-title2 {
+    color: #a100ae;
+    font-family: 'Raleway', sans-serif ;
+    font-size: 100px;
+    font-weight: 600;
+    margin-left: 600px;
+    margin-top: -40px;
+    
+}
