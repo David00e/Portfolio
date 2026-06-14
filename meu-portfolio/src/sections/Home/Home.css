@@ -16,3 +16,56 @@
     margin-top: -40px;
     
 }
+
+.home-title3{
+    color: rgb(192, 188, 188);
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 100;
+    margin-top: -160px;
+    margin-left: 40px;
+    
+}
+
+.destaque{
+    color: white;
+    font-style: italic;
+}
+
+.social {
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin-top: 80px;
+}
+
+.social li {
+  border: 1px solid #2c2c2c;
+  border-radius: 50px;
+}
+
+.social li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 12px 20px;
+
+  color: white;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+
+  transition: 0.5s ease;
+}
+
+.social li:hover {
+  border-color: #a100ae;
+}
+
+.social li a:hover {
+  color: #a100ae;
+}
